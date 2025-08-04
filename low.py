@@ -10,4 +10,6 @@ def compute_lcm(x, y):
            lcm = greater
    break
        greater += 1
-       
+      
+    return lcm
+
