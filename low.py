@@ -2,7 +2,8 @@ def compute_lcm(x, y):
 
     if x > y:
        greater = x
-
-   else:
+    else:
        greater = y
+   
+   while(True):
 
